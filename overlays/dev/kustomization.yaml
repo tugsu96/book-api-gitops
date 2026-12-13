@@ -7,4 +7,4 @@ resources:
 images:
   - name: book-api
     newName: tugsuuxd/book-api
-    newTag: "6b60fa4"
+    newTag: "cea35fb"
